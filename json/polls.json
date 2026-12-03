@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:08:51.420Z",
+  "updatedAt": "2026-12-03T13:35:18.548Z",
   "approval": [
     {
       "id": "appdonyoue3cb5b62",
@@ -13976,114 +13976,6 @@
       "internal": false,
       "partisan": null,
       "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonbig6odg1sml",
-      "poll_type": "approval",
-      "sample_size": 2984,
-      "population": "rv",
-      "url": "https://www.bigdatapoll.com/blog/trumps-approval-rating-declines-further-in-october",
-      "created_at": "2025-10-30",
-      "start_date": "2025-10-26",
-      "end_date": "2025-10-28",
-      "pollster": "Big Data Poll",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 45
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 51
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Public Polling Project"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonwas6aouqb4w",
-      "poll_type": "approval",
-      "sample_size": 2725,
-      "population": "a",
-      "url": "https://www.washingtonpost.com/documents/1d305cca-df33-44a8-ba8d-c98790a67f99.pdf",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-28",
-      "pollster": "Washington Post/ABC News/Ipsos",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 41
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 59
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonwasclo9rfib",
-      "poll_type": "approval",
-      "sample_size": 2203,
-      "population": "rv",
-      "url": "https://www.washingtonpost.com/documents/1d305cca-df33-44a8-ba8d-c98790a67f99.pdf",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-28",
-      "pollster": "Washington Post/ABC News/Ipsos",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 43
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 57
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonhara8449ebj",
-      "poll_type": "approval",
-      "sample_size": 1000,
-      "population": "rv",
-      "url": "https://pos.org/wp-content/uploads/2025/11/NBC-News-October-2025-Poll-11-02-2025-Release.pdf",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-28",
-      "pollster": "Hart Research Associates/Public Opinion Strategies",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 43
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 55
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "NBC News"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
     }
   ],
   "genericBallot": [
@@ -14192,60 +14084,6 @@
       "seat_name": null,
       "sponsors": [
         "Strength In Numbers"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202wasynrir54c",
-      "poll_type": "generic-ballot",
-      "sample_size": 2203,
-      "population": "rv",
-      "url": "https://www.washingtonpost.com/documents/1d305cca-df33-44a8-ba8d-c98790a67f99.pdf",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-28",
-      "pollster": "Washington Post/ABC News/Ipsos",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 46
-        },
-        {
-          "choice": "Rep",
-          "pct": 44
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202har3fuscn8p",
-      "poll_type": "generic-ballot",
-      "sample_size": 1000,
-      "population": "rv",
-      "url": "https://pos.org/wp-content/uploads/2025/11/NBC-News-October-2025-Poll-11-02-2025-Release.pdf",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-28",
-      "pollster": "Hart Research Associates/Public Opinion Strategies",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 50
-        },
-        {
-          "choice": "Rep",
-          "pct": 42
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "NBC News"
       ],
       "internal": false,
       "partisan": null,
@@ -15265,34 +15103,6 @@
       ],
       "seat_name": null,
       "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202bigdzhzvp2p",
-      "poll_type": "generic-ballot",
-      "sample_size": 2984,
-      "population": "rv",
-      "url": "https://www.bigdatapoll.com/blog/trumps-third-world-immigration-moratorium-widely-popular/",
-      "created_at": "2025-12-03",
-      "start_date": "2025-10-26",
-      "end_date": "2025-10-28",
-      "pollster": "Big Data Poll",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 43
-        },
-        {
-          "choice": "Rep",
-          "pct": 41
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Public Polling Project"
-      ],
       "internal": false,
       "partisan": null,
       "subject": "2026"
