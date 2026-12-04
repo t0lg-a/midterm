@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-03T13:35:18.548Z",
+  "updatedAt": "2026-12-04T19:47:12.845Z",
   "approval": [
+    {
+      "id": "appdonpro1d2beb69",
+      "poll_type": "approval",
+      "sample_size": 1509,
+      "population": "a",
+      "url": "https://www.prolific.com/polling/tracker-president-trump-approval",
+      "created_at": "2026-12-03",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-01",
+      "pollster": "Prolific",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 33
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 65
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [],
+      "internal": false,
+      "partisan": null,
+      "subject": "Donald Trump"
+    },
+    {
+      "id": "appdonpro56066257",
+      "poll_type": "approval",
+      "sample_size": null,
+      "population": "rv",
+      "url": "https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit",
+      "created_at": "2026-12-04",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-01",
+      "pollster": "Prolific",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 34
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 64
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [],
+      "internal": false,
+      "partisan": null,
+      "subject": "Donald Trump"
+    },
+    {
+      "id": "appdonyoua1190ea0",
+      "poll_type": "approval",
+      "sample_size": 1633,
+      "population": "a",
+      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econtoplines_pJSTasF.pdf",
+      "created_at": "2026-12-03",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-30",
+      "pollster": "YouGov",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 37
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 60
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [
+        "The Economist"
+      ],
+      "internal": false,
+      "partisan": null,
+      "subject": "Donald Trump"
+    },
+    {
+      "id": "appdonact6055f6e9",
+      "poll_type": "approval",
+      "sample_size": 816,
+      "population": "rv",
+      "url": "https://www.activote.net/analysis/trumps-approval-falls-to-a-new-second-term-low/",
+      "created_at": "2026-12-03",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
+      "pollster": "ActiVote",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 36
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 59
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [],
+      "internal": false,
+      "partisan": null,
+      "subject": "Donald Trump"
+    },
+    {
+      "id": "appdonmorbbff626a",
+      "poll_type": "approval",
+      "sample_size": 2205,
+      "population": "rv",
+      "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/09/MCPI-PI-Weekly.html",
+      "created_at": "2026-12-03",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-29",
+      "pollster": "Morning Consult",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 41
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 57
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [],
+      "internal": false,
+      "partisan": null,
+      "subject": "Donald Trump"
+    },
     {
       "id": "appdonyoue3cb5b62",
       "poll_type": "approval",
@@ -52,6 +184,34 @@
       "seat_name": null,
       "sponsors": [
         "The Economist"
+      ],
+      "internal": false,
+      "partisan": null,
+      "subject": "Donald Trump"
+    },
+    {
+      "id": "appdonhar50f7c9aa",
+      "poll_type": "approval",
+      "sample_size": 2150,
+      "population": "rv",
+      "url": "https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf",
+      "created_at": "2026-12-03",
+      "start_date": "2026-11-20",
+      "end_date": "2026-11-23",
+      "pollster": "HarrisX",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 41
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 56
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [
+        "Harvard CAPS"
       ],
       "internal": false,
       "partisan": null,
@@ -433,6 +593,35 @@
       ],
       "internal": false,
       "partisan": null,
+      "subject": "Donald Trump"
+    },
+    {
+      "id": "appdondatbd1fe73a",
+      "poll_type": "approval",
+      "sample_size": null,
+      "population": "lv",
+      "url": "https://media.jacobin.com/ebooks/188415003917/jacobindfpdsafund2026toplines.pdf",
+      "created_at": "2026-12-04",
+      "start_date": "2026-11-05",
+      "end_date": "2026-11-10",
+      "pollster": "Data for Progress",
+      "answers": [
+        {
+          "choice": "Approve",
+          "pct": 37
+        },
+        {
+          "choice": "Disapprove",
+          "pct": 61
+        }
+      ],
+      "seat_name": null,
+      "sponsors": [
+        "Jacobin",
+        "DSA Fund"
+      ],
+      "internal": false,
+      "partisan": "DEM",
       "subject": "Donald Trump"
     },
     {
@@ -13870,112 +14059,6 @@
       "internal": false,
       "partisan": null,
       "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonvernxggkb3t",
-      "poll_type": "approval",
-      "sample_size": 1567,
-      "population": "a",
-      "url": "https://www.gelliottmorris.com/p/new-poll-voters-want-democrats-to",
-      "created_at": "2025-10-31",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-29",
-      "pollster": "Verasight",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 41
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 56
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Strength In Numbers"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonnew4bxriuvb",
-      "poll_type": "approval",
-      "sample_size": 1158,
-      "population": "lv",
-      "url": "https://www.newsnationnow.com/polls/full-poll-results-newsnation-national-survey-trump",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-27",
-      "end_date": "2025-10-29",
-      "pollster": "NewsNation/Decision Desk HQ",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 43
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 57
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonnewfngi9rf1",
-      "poll_type": "approval",
-      "sample_size": 1609,
-      "population": "rv",
-      "url": "https://www.newsnationnow.com/polls/full-poll-results-newsnation-national-survey-trump",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-27",
-      "end_date": "2025-10-29",
-      "pollster": "NewsNation/Decision Desk HQ",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 41
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 57
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonovewels2rif",
-      "poll_type": "approval",
-      "sample_size": 1200,
-      "population": "rv",
-      "url": "https://overtoninsights.com/poll/november-2025",
-      "created_at": "2025-11-12",
-      "start_date": "2025-10-27",
-      "end_date": "2025-10-29",
-      "pollster": "Overton Insights/Targoz Market Research",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 43
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 55
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
     }
   ],
   "genericBallot": [
@@ -14057,86 +14140,6 @@
       "sponsors": [
         "The Economist"
       ],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202verl2j6ull5",
-      "poll_type": "generic-ballot",
-      "sample_size": 1567,
-      "population": "a",
-      "url": "https://www.gelliottmorris.com/p/new-poll-voters-want-democrats-to",
-      "created_at": "2025-10-31",
-      "start_date": "2025-10-24",
-      "end_date": "2025-10-29",
-      "pollster": "Verasight",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 49
-        },
-        {
-          "choice": "Rep",
-          "pct": 41
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Strength In Numbers"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202new6qw03vmk",
-      "poll_type": "generic-ballot",
-      "sample_size": 1158,
-      "population": "lv",
-      "url": "https://www.newsnationnow.com/polls/full-poll-results-newsnation-national-survey-trump",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-27",
-      "end_date": "2025-10-29",
-      "pollster": "NewsNation/Decision Desk HQ",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 47
-        },
-        {
-          "choice": "Rep",
-          "pct": 47
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202newox3d7bq2",
-      "poll_type": "generic-ballot",
-      "sample_size": 1609,
-      "population": "rv",
-      "url": "https://www.newsnationnow.com/polls/full-poll-results-newsnation-national-survey-trump",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-27",
-      "end_date": "2025-10-29",
-      "pollster": "NewsNation/Decision Desk HQ",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 45
-        },
-        {
-          "choice": "Rep",
-          "pct": 44
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
       "internal": false,
       "partisan": null,
       "subject": "2026"
