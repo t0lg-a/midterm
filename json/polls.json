@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:24:43.471Z",
+  "updatedAt": "2026-12-06T19:23:56.879Z",
   "approval": [
     {
       "id": "appdonpro1d2beb69",
@@ -13894,116 +13894,6 @@
       ],
       "seat_name": null,
       "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonactxm10zadf",
-      "poll_type": "approval",
-      "sample_size": 574,
-      "population": "a",
-      "url": "https://www.activote.net/trumps-approval-ticks-up#10-31-2025",
-      "created_at": "2025-11-01",
-      "start_date": "2025-10-01",
-      "end_date": "2025-10-31",
-      "pollster": "ActiVote",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 46
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 51
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonyourt3agasp",
-      "poll_type": "approval",
-      "sample_size": 2124,
-      "population": "a",
-      "url": "https://www.cbsnews.com/news/cbs-news-poll-shutdown-impact-economy-personal",
-      "created_at": "2025-11-02",
-      "start_date": "2025-10-29",
-      "end_date": "2025-10-31",
-      "pollster": "YouGov",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 41
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 59
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "CBS News"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdontipka0n7z4e",
-      "poll_type": "approval",
-      "sample_size": 1418,
-      "population": "a",
-      "url": "https://tippinsights.com/too-much-winning-trumps-favorability-slumps-in-november-as-voters-take-stock-i-i-tipp-poll",
-      "created_at": "2025-11-03",
-      "start_date": "2025-10-28",
-      "end_date": "2025-10-31",
-      "pollster": "TIPP Insights",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 40
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 51
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Issues & Insights"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdontalromhlmib",
-      "poll_type": "approval",
-      "sample_size": 1000,
-      "population": "a",
-      "url": "https://www.scrippsnews.com/health/premium-pain/americans-say-health-insurance-costs-are-a-thorn-in-my-side",
-      "created_at": "2025-11-07",
-      "start_date": "2025-10-28",
-      "end_date": "2025-10-31",
-      "pollster": "Talker Research",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 44
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 46
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Scripps News"
-      ],
       "internal": false,
       "partisan": null,
       "subject": "Donald Trump"
