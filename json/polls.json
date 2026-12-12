@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:30:27.516Z",
+  "updatedAt": "2026-12-12T04:20:56.546Z",
   "approval": [
     {
       "id": "appdonpro1d2beb69",
@@ -13653,62 +13653,6 @@
       "internal": false,
       "partisan": "REP",
       "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonrmgtcgnbgl7",
-      "poll_type": "approval",
-      "sample_size": 3000,
-      "population": "rv",
-      "url": "https://napolitannews.org/jobapproval#11-06-2025",
-      "created_at": "2025-11-07",
-      "start_date": "2025-10-29",
-      "end_date": "2025-11-06",
-      "pollster": "RMG Research",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 46
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 51
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Napolitan Institute"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
-    },
-    {
-      "id": "appdonhar3dgidqsm",
-      "poll_type": "approval",
-      "sample_size": 2000,
-      "population": "rv",
-      "url": "https://harvardharrispoll.com/wp-content/uploads/2025/11/HHP_Nov2025_KeyResults.pdf",
-      "created_at": "2025-11-11",
-      "start_date": "2025-11-04",
-      "end_date": "2025-11-06",
-      "pollster": "HarrisX/Harris Poll",
-      "answers": [
-        {
-          "choice": "Approve",
-          "pct": 44
-        },
-        {
-          "choice": "Disapprove",
-          "pct": 51
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [
-        "Harvard CAPS"
-      ],
-      "internal": false,
-      "partisan": null,
-      "subject": "Donald Trump"
     }
   ],
   "genericBallot": [
@@ -13948,32 +13892,6 @@
         {
           "choice": "Rep",
           "pct": 39.3
-        }
-      ],
-      "seat_name": null,
-      "sponsors": [],
-      "internal": false,
-      "partisan": null,
-      "subject": "2026"
-    },
-    {
-      "id": "gen202cygl643olc7",
-      "poll_type": "generic-ballot",
-      "sample_size": 1500,
-      "population": "lv",
-      "url": "https://www.cygn.al/wp-content/uploads/2025/11/Cygnal-National-NVT-Nov25-Deck-Public.pdf",
-      "created_at": "2025-11-14",
-      "start_date": "2025-11-05",
-      "end_date": "2025-11-06",
-      "pollster": "Cygnal",
-      "answers": [
-        {
-          "choice": "Dem",
-          "pct": 49.7
-        },
-        {
-          "choice": "Rep",
-          "pct": 43.6
         }
       ],
       "seat_name": null,
